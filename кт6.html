@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitesquare</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Grid Container */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-gap: 20px;
+        }
+
+        /* Header */
+        header {
+            grid-column: 1 / -1;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .header-title {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        .header-subtitle {
+            font-size: 1.2rem;
+            color: #ecf0f1;
+            font-style: italic;
+        }
+
+        /* Navigation */
+        nav {
+            grid-column: 1 / -1;
+            background-color: #34495e;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #2c3e50;
+        }
+
+        /* Main Content Sections */
+        .section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        /* About Section */
+        .about {
+            grid-column: span 6;
+        }
+
+        /* Services Section */
+        .services {
+            grid-column: span 6;
+        }
+
+        /* Clients Section */
+        .clients {
+            grid-column: span 4;
+        }
+
+        /* CEO Section */
+        .ceo {
+            grid-column: span 4;
+        }
+
+        /* Team Section */
+        .team {
+            grid-column: span 4;
+        }
+
+        /* Footer */
+        footer {
+            grid-column: 1 / -1;
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        /* List Styling */
+        ul.custom-list {
+            list-style-position: inside;
+            margin-left: 15px;
+        }
+
+        ul.custom-list li {
+            margin-bottom: 8px;
+        }
+
+        /* Client/Feed Items */
+        .feed-item {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .feed-title {
+            color: #2980b9;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .feed-date {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        /* Team Members */
+        .team-members {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .team-member {
+            text-align: center;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        .member-name {
+            font-weight: bold;
+            margin-top: 8px;
+            color: #2c3e50;
+        }
+
+        .member-role {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about, .services {
+                grid-column: span 12;
+            }
+            
+            .clients, .ceo, .team {
+                grid-column: span 12;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav a {
+                display: block;
+                width: 100%;
+                text-align: center;
+                margin-bottom: 5px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .team-members {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- Header -->
+        <header>
+            <h1 class="header-title">FUSCE VITAE NIBH QUIS DIAM FERMENTUM</h1>
+            <p class="header-subtitle">Titan adjusting illness committee</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> LOREM IPSUM DOLOP</a></li>
+                <li><a href="#"><i class="fas fa-cogs"></i> ULTIRCICS PILLINIENQUE</a></li>
+                <li><a href="#"><i class="fas fa-briefcase"></i> ALIQUAM IPSUM</a></li>
+                <li><a href="#"><i class="fas fa-envelope"></i> NULLAM SED MAURIS UT</a></li>
+            </ul>
+        </nav>
+
+        <!-- About Section -->
+        <section class="section about">
+            <h2 class="section-title">ABOUT WHITESQUARE</h2>
+            <p>In ultracis pelentesque massa a porta. Aliquam ipsum enim, hendreri ut porta nec, tilantecepte et nula. In oper m dia, sit amet scelerique nunc, Aenean augue acus, convulla ac vulputate vitae, nulla non lectus. Dosec feindreri lacus ac massa enim feindreri sagittis lacus tempor. Vivamus et dui et neque accumsan varius et ut erat. Enom augue arcu, convulla ac ultrices.</p>
+            <p><strong>Basal mass</strong></p>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section services">
+            <h2 class="section-title">SERVICES</h2>
+            <p>In ultracis pelentesque massa a porta. Aliquam ipsum enim, hendreri ut porta nec, tilantecepte et nula. In oper m dia, sit amet scelerique nunc, Aenean augue acus, convulla ac vulputate vitae, nulla non lectus. Dosec feindreri lacus ac massa enim feindreri sagittis lacus tempor. Vivamus et dui et neque accumsan varius et ut erat. Enom augue arcu, convulla ac ultrices.</p>
+            <p><strong>Basal nose</strong></p>
+        </section>
+
+        <!-- Clients Section -->
+        <section class="section clients">
+            <h2 class="section-title">OUR CLIENTS</h2>
+            <ul class="custom-list">
+                <li>CHECKLESS</li>
+            </ul>
+            
+            <div class="feed-item">
+                <div class="feed-title">WHITER FEED</div>
+                <div class="feed-date">20 oct</div>
+                <p>In ultracis pelentesque massa a porta. Aliquam ipsum enim, hendreri ut porta nec, tilantecepte et nula. In oper m dia, sit amet scelerique nunc, Aenean augue acus, convulla ac vulputate vitae, nulla non lectus.</p>
+            </div>
+        </section>
+
+        <!-- CEO Section -->
+        <section class="section ceo">
+            <h2 class="section-title">A WORLD FROM OUR CEO</h2>
+            <p>In ultracis pelentesque massa a porta. Aliquam ipsum enim, hendreri ut porta nec, tilantecepte et nula. In oper m dia, sit amet scelerique nunc, Aenean augue acus, convulla ac vulputate vitae, nulla non lectus. Dosec feindreri lacus ac massa enim feindreri sagittis lacus tempor. Vivamus et dui et neque accumsan varius et ut erat. Enom augue arcu, convulla ac ultrices.</p>
+            <p><strong>Basal nose</strong></p>
+        </section>
+
+        <!-- Team Section -->
+        <section class="section team">
+            <h2 class="section-title">OUR TEAM</h2>
+            <div class="team-members">
+                <div class="team-member">
+                    <i class="fas fa-user-circle fa-3x" style="color: #3498db;"></i>
+                    <div class="member-name">Albert</div>
+                    <div class="member-role">5 minutes</div>
+                    <div class="member-role">Surgical</div>
+                </div>
+                <div class="team-member">
+                    <i class="fas fa-user-circle fa-3x" style="color: #e74c3c;"></i>
+                    <div class="member-name">Painter</div>
+                    <div class="member-role">10 minutes</div>
+                    <div class="member-role">Cerebral</div>
+                </div>
+                <div class="team-member">
+                    <i class="fas fa-user-circle fa-3x" style="color: #2ecc71;"></i>
+                    <div class="member-name">Striclat</div>
+                    <div class="member-role">Netiveness</div>
+                </div>
+                <div class="team-member">
+                    <i class="fas fa-user-circle fa-3x" style="color: #f39c12;"></i>
+                    <div class="member-name">Sheramy</div>
+                    <div class="member-role">Minute</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Copyright © 2022 Whitesquare. A exhibit number</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                <i class="fas fa-map-marker-alt"></i> 123 Main Street, City, Country | 
+                <i class="fas fa-phone"></i> +1 234 567 890 | 
+                <i class="fas fa-envelope"></i> info@whitesquare.com
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
